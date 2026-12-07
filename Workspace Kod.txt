@@ -118,3 +118,6 @@ Ts_ctrl = 0.01;
 
 % Servo Parameters
 servo_tau = 0.05;
+
+Ki_gamma = 0.3925695429170102;
+Ki_theta = 0.6;
