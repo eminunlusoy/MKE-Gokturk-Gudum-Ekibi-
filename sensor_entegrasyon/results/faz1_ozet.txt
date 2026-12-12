@@ -1,0 +1,15 @@
+FAZ 1 - MAX-M10N-10B modeli, SonModel referans uçuşu (açık çevrim)
+Ayarlar: GPS+GAL+BDS_B1I, 10 Hz, gecikme 50 ms, ReacqTime 2 s, dinamik limit 4 g, anten kolu 0
+
+|a| > 4 g aralığı (kinematik)        : 0.040 - 2.805 s
+ilk "fix yok" mesajı                 : 0.150 s (epok 0.10 s)
+yeniden fix mesajı                   : 4.950 s (epok 4.90 s)
+GNSS'siz süre (mesaj bazında)        : 4.80 s, 48 epok
+uçuştaki toplam mesaj / fix'li        : 228 / 179
+
+Fix'li mesajlarda hata (gecikme hariç, kendi epok zamanındaki gerçeğe göre):
+  yatay konum  RMS 1.57 m, maks 2.02 m
+  düşey konum  RMS 4.85 m, maks 5.77 m
+  hız (3B)     RMS 0.056 m/s, maks 0.114 m/s
+Yayın anındaki gerçeğe göre 3B konum hatası (50 ms gecikme dahil): RMS 8.99 m, maks 12.60 m
+  (kestirici ölçümü kendi epok zamanına (tEpoch) göre kullanmalı; aksi halde bu hata eklenir)

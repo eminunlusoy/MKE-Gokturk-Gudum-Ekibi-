@@ -1,0 +1,24 @@
+FAZ 2 - Sensörler SonModel'e bağlı (dinleme modu; kontrol gerçek değerle)
+Adım 0.5 ms, simülasyon süresi 32.6 s (yorumlanan mod), uçuş 22.80 s
+
+Uçuş değişmedi mi (Faz 0 ile maks. fark):
+  h 0 m, theta 0 deg, kanat sapması 0
+
+ADIS16470 (22806 örnek, 1000 Hz; CBE rampada açık):
+  gyro hatası, süzülme ortalaması [deg/s] : [-0.0010 0.0323 -0.0365]  (1 sigma gürültü 0.165)
+  gyro hatası, yanma ortalaması   [deg/s] : [-0.0401 -0.0231 0.1831]  (g-duyarlılık dahil)
+  ivme hatası, süzülme ortalaması [mg]    : [3.00 -1.81 2.39]  (1 sigma gürültü 2.12)
+  ivme hatası, yanma ortalaması   [mg]    : [7.78 -10.44 26.88]  (ölçek/doğrusalsızlık dahil)
+  tepe ölçüm: |gyro| 19.3 deg/s (doyma 2000), |ivme| 8.81 g (doyma 40)
+
+BMP581 (2761 örnek, 121 Hz):
+  basınç hatası RMS 91.4 Pa, maks 161.0 Pa  -> eşdeğer irtifa RMS 8.7 m, maks 15.0 m
+  bunun statik port Cp(M) payı (ÖRNEK tablo): maks 19.3 m
+
+RM3100 (3344 örnek, 147 Hz):
+  ham ölçüm ile gerçek alan arası açı     : RMS 3.19 deg, maks 5.07 deg (sert/yumuşak demir ÖRNEK)
+  demir etkileri çıkarıldıktan sonra açı  : RMS 1.07 deg, maks 1.36 deg (gürültü, kazanç/yerleşim hatası)
+
+MAX-M10N-10B (228 mesaj, 179 fix'li):
+  fix kaybı epok 0.10 s -> yeniden fix epok 4.90 s (Faz 1 açık çevrim: 0.10 -> 4.90 s)
+  fix'li epoklarda yatay konum RMS 1.57 m, düşey RMS 4.85 m, hız RMS 0.056 m/s

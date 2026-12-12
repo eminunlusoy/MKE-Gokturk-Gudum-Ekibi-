@@ -1,0 +1,25 @@
+FAZ 0 - SonModel referans koşusu (truth girişli kontrolcü)
+Model: SonModel.slx (değiştirilmedi), tarih: 12-Dec-2026 19:34:33
+
+Uçuş (0.5 ms adım):
+  bitiş (yer teması)      : 22.805 s
+  apogee                  : 657.9 m @ 11.85 s
+  maks. Mach / hava hızı  : 0.616 / 206.8 m/s
+  menzil (X)              : 2999.6 m
+  kontrol aktif           : 3.06 - 22.79 s
+  maks. kinematik ivme    : 8.23 g  (4 g üstünde toplam 2.77 s)
+  maks. özgül kuvvet      : 8.80 g
+  kontrol: ort |g_b|      : 9.8100 m/s^2
+  kontrol: maks |f_b - (F_applied-Fg)/m| : 1.49e-14 m/s^2
+
+5 ms ile 0.5 ms adım farkı (5 ms ızgarasında):
+  h                  maks |fark| =    0.04032 m      (sinyal tepe değeri 657.9)
+  Theta              maks |fark| =   0.003391 deg    (sinyal tepe değeri 45)
+  q                  maks |fark| =   0.005103 deg/s  (sinyal tepe değeri 18.96)
+  AoA_signed         maks |fark| =   0.004728 deg    (sinyal tepe değeri 45)
+  gamma              maks |fark| =   0.003168 deg    (sinyal tepe değeri 45)
+  Deflection_actual  maks |fark| =  7.907e-05 -      (sinyal tepe değeri 0.1251)
+  Mach               maks |fark| =  6.899e-06 -      (sinyal tepe değeri 0.6158)
+  apogee: 657.964 m (5 ms)  657.936 m (0.5 ms)
+  X konumu (ortak son zaman t = 22.805 s): 2999.58 m (5 ms)  2999.62 m (0.5 ms)
+  çalışma süresi: 96.5 s (5 ms)  93.1 s (0.5 ms)  [ilk koşu derleme içerir]
